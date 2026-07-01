@@ -4,7 +4,7 @@
 
 ## Context
 
-The dominant legacy desktop database model binds each layout to exactly one **table occurrence** and routes all related data through a graph of **duplicated nodes**. The same table related two different ways requires two occurrences. This is the single most limiting and frustrating aspect of that model — and the well-known community "anchor/buoy" organizing convention exists only as a workaround for the resulting node explosion. It is a workaround for a modeling mistake, not a feature.
+Here's the thing we're deliberately *not* copying. The dominant legacy desktop database model binds each layout to exactly one **table occurrence** and routes all related data through a graph of **duplicated nodes**. The same table related two different ways requires two occurrences. This is the single most limiting and frustrating aspect of that model — and the well-known community "anchor/buoy" organizing convention exists only as a workaround for the resulting node explosion. It is a workaround for a modeling mistake, not a feature.
 
 The tension: a layout genuinely needs a predictable *"what record am I?"* context (the one good thing occurrences provide), but the rigid "one occurrence + everything flows from one anchor" model is too constraining.
 

@@ -4,7 +4,7 @@
 
 ## Context
 
-User-created tables need somewhere to store their rows. Three candidate strategies:
+When someone makes a table, its rows have to live somewhere. This is the most load-bearing decision in the whole project, so we weighed three ways to do it:
 
 1. **Real SQLite tables** — `CREATE TABLE` / `ALTER TABLE` at runtime from field metadata (schema-on-write).
 2. **JSON-per-record** — one `records` table with a `data JSON` column, queried via `json_extract` + expression indexes.

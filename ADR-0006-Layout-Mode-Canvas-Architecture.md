@@ -4,7 +4,7 @@
 
 ## Context
 
-Part of [#5](https://github.com/solutionscay/record-maker/issues/5). Grounds the Layout Mode canvas architecture in a verified research pass (sources cited). This is the engine of the product, so it's specced deliberately — no shortcuts.
+Part of [#5](https://github.com/solutionscay/record-maker/issues/5). The Layout Mode canvas is where the product lives or dies — it's the thing people actually touch to build their app — so this one got a proper research pass (sources cited at the bottom) and zero corner-cutting. The decisions below are already shipping; this ADR is the reasoning, not a proposal.
 
 ## Decision
 

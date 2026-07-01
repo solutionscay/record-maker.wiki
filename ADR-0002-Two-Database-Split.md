@@ -4,7 +4,7 @@
 
 ## Context
 
-An app's **definition** (metadata) and its **user records** are different concerns with different schema lifecycles: the metadata schema is **fixed** (we control it), while the user-table schema is **dynamic** (created at runtime from metadata). Mixing them in one schema-space muddies migrations, backups, and publishing.
+An app's **definition** (the metadata) and its **records** (the data people type in) are two very different animals with two very different lifecycles: the metadata schema is **fixed** (we control it), while the user-table schema is **dynamic** (created at runtime from metadata). Mixing them in one schema-space muddies migrations, backups, and publishing.
 
 ## Decision
 

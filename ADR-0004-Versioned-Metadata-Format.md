@@ -4,7 +4,7 @@
 
 ## Context
 
-The metadata schema **is** the platform's public file format — the equivalent of a packaged desktop-database product's binary file. For a platform, this is load-bearing under every app ever built on it. It must be able to **evolve without breaking existing apps** and, equally, without **ossifying** (refusing to change is also death — arguably the incumbent desktop tools' real sin is under-investment, not refusing to break compatibility).
+The metadata schema **is** the platform's public file format — our equivalent of the binary file a boxed desktop-database product ships. Get this wrong and every app anyone ever builds inherits the mistake. For a platform, this is load-bearing under every app ever built on it. It must be able to **evolve without breaking existing apps** and, equally, without **ossifying** (refusing to change is also death — arguably the incumbent desktop tools' real sin is under-investment, not refusing to break compatibility).
 
 The real discipline is therefore **not** "freeze forever." Even long-lived desktop database formats have migrated across breaking version bumps. The rule is: **migrate, never silently break.**
 

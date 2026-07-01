@@ -4,7 +4,7 @@
 
 ## Context
 
-record-maker mirrors the two primary modes of classic desktop database tools — **Browse** (use the app) and **Layout** (design it) — and needs an application shell that hosts both. The reference behaviour: such tools keep most chrome **persistent** and swap only specific regions when the mode changes.
+record-maker has two modes, borrowed from the classic desktop-database playbook: **Browse** (use the app) and **Layout** (design it). Both need a home, and we need one shell that hosts them without feeling like two different programs bolted together. The reference behaviour: such tools keep most chrome **persistent** and swap only specific regions when the mode changes.
 
 - *Browse:* record-navigation chrome (the "flipbook": prev/next, "N of M", found-set), a layout pop-up, Form/List/Table view toggle, and live, editable fields.
 - *Layout:* part labels (Header/Body/Footer bands), a tools palette, the Inspector (Position/Style/Appearance/Data), and objects shown as editable rectangles with handles — no live data.
